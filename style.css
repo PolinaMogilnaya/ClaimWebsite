@@ -36,3 +36,6 @@ h1,h2,strong,b{font-weight:400}
   .release{margin-top:3rem}
 }
 @media (prefers-reduced-motion:reduce){.glyph img{transition:none}}
+.release figcaption a{color:#00e}
+.caret{display:inline-block;width:0;height:1em;vertical-align:-.15em;box-shadow:0 0 0 .5px #000;animation:blink .8s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
